@@ -4,7 +4,7 @@ A MERN job portal with role-based dashboards for candidates and employers.
 
 ![CI](https://github.com/kknsrn/hirehub/actions/workflows/ci.yml/badge.svg)
 
-**🔗 Live demo:** _coming soon_  
+**🔗 Live demo:** https://hirehub-4rei.onrender.com  
 **📦 Repo:** https://github.com/kknsrn/hirehub
 
 > Hosted on a free tier — the first request after a while can take ~30–50 s while the server wakes up.
